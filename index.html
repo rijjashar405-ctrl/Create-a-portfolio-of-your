@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Rijja | Portfolio</title> <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --green: #00c896;
+            --purple: #6f42c1;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: linear-gradient(90deg, var(--purple), var(--green));
+        }
+
+        /* Hero */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, var(--purple), var(--green));
+            color: white;
+            display: flex;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* Sections */
+        .section {
+            padding: 90px 0;
+            background: linear-gradient(135deg, #f6f3ff, #eafff8);
+        }
+
+        .section-title {
+            color: var(--purple);
+            font-weight: 700;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        /* Cards */
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, .1);
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        /* Skills */
+        .progress {
+            height: 12px;
+            border-radius: 10px;
+        }
+
+        .progress-bar {
+            background: linear-gradient(90deg, var(--green), var(--purple));
+        }
+
+        /* Certificate */
+        .certificate {
+            border: 4px solid;
+            border-image: linear-gradient(90deg, var(--purple), var(--green)) 1;
+            padding: 30px;
+            border-radius: 20px;
+            background: white;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(90deg, var(--purple), var(--green));
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body> <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container"> <a class="navbar-brand fw-bold" href="#">Rijja</a> <button class="navbar-toggler"
+                data-bs-toggle="collapse" data-bs-target="#nav"> <span class="navbar-toggler-icon"></span> </button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certificate">Certificate</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav> <!-- Home -->
+    <section id="home" class="hero">
+        <div class="container" data-aos="zoom-in">
+            <h1 class="display-4 fw-bold">Hi, I'm Rijja 👋</h1>
+            <p class="lead">Class 6 Student | Future Web Developer</p>
+            <p>Lahore, Pakistan 🇵🇰</p>
+        </div>
+    </section> <!-- About -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <div class="row align-items-center">
+                <div class="col-md-6" data-aos="fade-right">
+                    <p> My name is <strong>Rijja</strong>. I study in <strong>Class 6</strong> at <strong>The Educators
+                            School</strong>. I love learning technology and creating websites using HTML, CSS, and
+                        Bootstrap. </p>
+                </div>
+                <div class="col-md-6 text-center" data-aos="fade-left"> <img src="https://via.placeholder.com/250"
+                        class="img-fluid rounded-circle"> </div>
+            </div>
+        </div>
+    </section> <!-- Skills -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">My Skills</h2>
+            <p data-aos="fade-right">HTML</p>
+            <div class="progress mb-3" data-aos="fade-left">
+                <div class="progress-bar" style="width:80%"></div>
+            </div>
+            <p data-aos="fade-right">CSS</p>
+            <div class="progress mb-3" data-aos="fade-left">
+                <div class="progress-bar" style="width:70%"></div>
+            </div>
+            <p data-aos="fade-right">Bootstrap</p>
+            <div class="progress mb-3" data-aos="fade-left">
+                <div class="progress-bar" style="width:65%"></div>
+            </div>
+        </div>
+    </section> <!-- Certificate -->
+    <section id="certificate" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="zoom-in">Certificate</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="certificate text-center" data-aos="flip-up">
+                        <h3 class="fw-bold" style="color:var(--purple)">Certificate of Achievement</h3>
+                        <hr>
+                        <p>This certificate is proudly awarded to</p>
+                        <h2 class="fw-bold" style="color:var(--green)">Rijja</h2>
+                        <p> For successfully learning the basics of <strong>HTML, CSS, and Bootstrap</strong> and
+                            creating a professional portfolio website. </p>
+                        <p><strong>Class:</strong> 6 | <strong>School:</strong> The Educators</p>
+                        <p><strong>Location:</strong> Lahore, Pakistan</p>
+                        <p class="mt-3">🏆 Future Web Developer 🏆</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Contact Me</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6" data-aos="fade-up"> <input class="form-control mb-3" placeholder="Your Name">
+                    <input class="form-control mb-3" placeholder="Your Email"> <textarea class="form-control mb-3"
+                        rows="4" placeholder="Message"></textarea> <button class="btn w-100 text-white"
+                        style="background:linear-gradient(90deg,var(--purple),var(--green))"> Send Message </button>
+                </div>
+            </div>
+        </div>
+    </section> <!-- Footer -->
+    <footer>
+        <p>© 2026 Rijja | Portfolio</p>
+    </footer> <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script> AOS.init({ duration: 1000, once: true }); </script>
+</body>
+
+</html> 
